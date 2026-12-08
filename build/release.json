@@ -1,0 +1,66 @@
+{
+  "provider_type": "sendmail",
+  "repository": "certimate-go/plugin-provider-sendmail-notifier",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "0fe699bf10518ea8d1c5c22edcb1386f7b23123a",
+  "build_run_id": "48041459854",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5613264,
+      "sha256": "850748f121e87af719c2f25c1d8c49e8096735ea080d1e446062fd9edaa1b891"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5271964,
+      "sha256": "6a4f3fefaf5a3a492e8dce0b6bc017e7949f868862dffd00ce6439e0b31caad6"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5608498,
+      "sha256": "2d8e02ba45e42eede229e0b50426acf6dfacb0df6a52fd5ed6fba98c1788b04f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5292888,
+      "sha256": "57d326ec97bdacc4f0cae4f2f5f9349659ab8371520e84f983759318f1500eac"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5063710,
+      "sha256": "6380b70ca204f628eec37473b1d24cb5753504e22047ee81da04c17779cb87ef"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5421779,
+      "sha256": "2cd3a3764b6e1ba0e07a8277caa9babe2e73f08a8c2b3b3cbbe9e505bc86eff4"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5738295,
+      "sha256": "c5a22049a2abc8f6cc984a8d9ccbcd11d2df7e2512a00caf60653fd4c3a7345e"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5146002,
+      "sha256": "39de1bff5e1e9a0a3b73a7ee889d4f2163cb00fde4c38beb1ede35064954903c"
+    }
+  ]
+}
