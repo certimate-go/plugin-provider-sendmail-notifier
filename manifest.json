@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "sendmail",
+  "binary": "sendmail.exe",
+  "capability": "notify",
+  "description": "Send email using the server’s sendmail-compatible command.",
+  "display_name_key": "plugin.sendmail.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "sendmail",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

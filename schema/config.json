@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "sendmail",
+  "category": "notify",
+  "schema": {
+    "columns": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "sendmail",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "from",
+        "valueType": "text",
+        "labelKey": "plugin.sendmail.access.from",
+        "required": true
+      },
+      {
+        "name": "to",
+        "valueType": "text",
+        "labelKey": "plugin.sendmail.access.to",
+        "required": true,
+        "extraKey": "plugin.sendmail.access.to.help"
+      }
+    ]
+  }
+}

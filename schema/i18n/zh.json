@@ -1,0 +1,7 @@
+{
+  "plugin.sendmail.name": "本地邮件",
+  "plugin.sendmail.description": "使用服务器上的 sendmail 兼容命令发送邮件。",
+  "plugin.sendmail.access.from": "发件地址",
+  "plugin.sendmail.access.to": "收件地址",
+  "plugin.sendmail.access.to.help": "主机须提供 sendmail 兼容程序。多个收件地址用逗号分隔。"
+}
