@@ -1,0 +1,7 @@
+{
+  "plugin.sendmail.name": "Local Mail",
+  "plugin.sendmail.description": "Send email using the server’s sendmail-compatible command.",
+  "plugin.sendmail.access.from": "Sender address",
+  "plugin.sendmail.access.to": "Recipient address",
+  "plugin.sendmail.access.to.help": "The host must provide a sendmail-compatible binary. Separate multiple recipients with commas."
+}
